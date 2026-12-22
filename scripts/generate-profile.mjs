@@ -10,9 +10,11 @@ const SNAPSHOT_PATH = path.join(ROOT, 'data', 'github-profile.json');
 const USERNAME = process.env.GITHUB_USERNAME || 'mhattaprima';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 const PORTFOLIO_URL = 'https://mhattaprima.github.io/portofolio/';
-const HIDDEN_REPOS = new Set(['portofolio', USERNAME.toLowerCase()]);
+const HIDDEN_REPOS = new Set([USERNAME.toLowerCase()]);
 
 const REPO_NOTES = {
+  portofolio:
+    'Personal GitHub-synced developer portfolio built with Vite and vanilla JavaScript.',
   AutoPas:
     'Mobile workshop cashier app (Flutter, Supabase, WhatsApp wa.me) for Teaching Factory TKRO SMK Negeri Pasirian.',
   'archipelago-hatta':
@@ -513,7 +515,7 @@ async function main() {
 
   const visibleRepos = (data.repos || [])
     .filter((r) => !HIDDEN_REPOS.has(r.name.toLowerCase()))
-    .slice(0, 6);
+    .slice(0, 12);
 
   await fs.writeFile(path.join(ASSETS_DIR, 'hero.svg'), buildHeroSvg(data), 'utf8');
   await fs.writeFile(path.join(ASSETS_DIR, 'stats.svg'), buildStatsSvg(data), 'utf8');
