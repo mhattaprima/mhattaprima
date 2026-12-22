@@ -16,7 +16,7 @@
       <text x="40" y="122" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">8</text>
     
       <text x="255" y="78" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">CONTRIBUTIONS (1Y)</text>
-      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">86</text>
+      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">92</text>
     
       <text x="40" y="170" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">ACTIVE DAYS</text>
       <text x="40" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">7</text>
@@ -28,12 +28,12 @@
   <clipPath id="lang-bar"><rect x="540" y="94" width="420" height="14" rx="7" /></clipPath>
   <rect x="540" y="94" width="420" height="14" rx="7" fill="#1e211c" />
   <g clip-path="url(#lang-bar)">
-    <rect x="540" y="94" width="171" height="14" fill="#f1e05a" /><rect x="711" y="94" width="88" height="14" fill="#00B4AB" /><rect x="799" y="94" width="57" height="14" fill="#4F5D95" /><rect x="856" y="94" width="44" height="14" fill="#8b8d83" /><rect x="900" y="94" width="35" height="14" fill="#663399" /><rect x="935" y="94" width="25" height="14" fill="#e34c26" />
+    <rect x="540" y="94" width="175" height="14" fill="#f1e05a" /><rect x="715" y="94" width="88" height="14" fill="#00B4AB" /><rect x="803" y="94" width="57" height="14" fill="#4F5D95" /><rect x="860" y="94" width="48" height="14" fill="#8b8d83" /><rect x="908" y="94" width="35" height="14" fill="#663399" /><rect x="943" y="94" width="17" height="14" fill="#3572A5" />
   </g>
   
       <circle cx="545" cy="136" r="4.5" fill="#f1e05a" />
       <text x="558" y="140" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">JavaScript</text>
-      <text x="738" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">39%</text>
+      <text x="738" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">40%</text>
     
       <circle cx="761" cy="136" r="4.5" fill="#00B4AB" />
       <text x="774" y="140" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Dart</text>
@@ -45,14 +45,14 @@
     
       <circle cx="761" cy="170" r="4.5" fill="#8b8d83" />
       <text x="774" y="174" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Blade</text>
-      <text x="954" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">10%</text>
+      <text x="954" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">11%</text>
     
       <circle cx="545" cy="204" r="4.5" fill="#663399" />
       <text x="558" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">CSS</text>
       <text x="738" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">8%</text>
     
-      <circle cx="761" cy="204" r="4.5" fill="#e34c26" />
-      <text x="774" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">HTML</text>
-      <text x="954" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">6%</text>
+      <circle cx="761" cy="204" r="4.5" fill="#3572A5" />
+      <text x="774" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Python</text>
+      <text x="954" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">4%</text>
     
 </svg>

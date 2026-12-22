@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-22T14:57:44.973Z",
+  "syncedAt": "2026-12-22T15:05:23.440Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -27,7 +27,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 39
+      "percentage": 40
     },
     {
       "name": "Dart",
@@ -42,7 +42,7 @@
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 10
+      "percentage": 11
     },
     {
       "name": "CSS",
@@ -50,9 +50,9 @@
       "percentage": 8
     },
     {
-      "name": "HTML",
-      "color": "#e34c26",
-      "percentage": 6
+      "name": "Python",
+      "color": "#3572A5",
+      "percentage": 4
     }
   ],
   "repos": [
@@ -64,7 +64,18 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/mhattaprima",
       "homepage": "",
-      "pushedAt": "2026-12-22T14:57:25Z",
+      "pushedAt": "2026-12-22T15:04:59Z",
+      "fork": false
+    },
+    {
+      "name": "portofolio",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/portofolio",
+      "homepage": "",
+      "pushedAt": "2026-12-22T15:04:45Z",
       "fork": false
     },
     {
@@ -123,17 +134,6 @@
       "fork": false
     },
     {
-      "name": "portofolio",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/portofolio",
-      "homepage": "",
-      "pushedAt": "2026-12-20T11:39:34Z",
-      "fork": false
-    },
-    {
       "name": "AutoPas",
       "description": "",
       "language": "Dart",
@@ -146,7 +146,7 @@
     }
   ],
   "contributions": {
-    "totalContributions": 86,
+    "totalContributions": 92,
     "streak": {
       "current": 1,
       "longest": 2,
