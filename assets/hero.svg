@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-label="Muhammad Hatta — Kinetic Editorial Profile">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.14em; }
+    .sans { font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-33.3333%); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .track { animation: marquee 28s linear infinite; }
+    .dot-live { animation: pulse 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .track, .dot-live { animation: none; }
+    }
+  </style>
+  <rect width="1000" height="316" rx="14" fill="#10110f" />
+  <rect x="0.5" y="0.5" width="999" height="315" rx="13.5" fill="none" stroke="rgba(243,240,232,0.11)" />
+
+  <!-- Top editorial bar -->
+  <circle cx="46" cy="40" r="4" fill="#d3ff52" class="dot-live" />
+  <text x="60" y="44" fill="#d4d3c9" font-size="11.5" font-weight="600" class="mono">@MHATTAPRIMA</text>
+  <text x="500" y="44" text-anchor="middle" fill="#8b8d83" font-size="11" class="mono">INDONESIA  ·  WIB (UTC+7)</text>
+  <rect x="814" y="25" width="144" height="28" rx="14" fill="#d3ff52" />
+  <text x="886" y="43" text-anchor="middle" fill="#10110f" font-size="10.5" font-weight="700" class="mono">LIVE PORTFOLIO</text>
+  <line x1="40" y1="70" x2="960" y2="70" stroke="rgba(243,240,232,0.20)" stroke-width="1" />
+
+  <!-- Main display headline -->
+  <text x="40" y="156" fill="#f3f0e8" font-size="72" font-weight="600" letter-spacing="-2.4" class="sans">MUHAMMAD HATTA<tspan fill="#d3ff52">.</tspan></text>
+  <text x="42" y="198" fill="#b2b2a8" font-size="17" font-weight="400" class="sans">Building interactive web apps, Flutter mobile tools, and IoT interfaces in public.</text>
+
+  <!-- Kinetic marquee strip -->
+  <line x1="40" y1="234" x2="960" y2="234" stroke="rgba(243,240,232,0.20)" stroke-width="1" />
+  <clipPath id="marquee-clip"><rect x="40" y="236" width="920" height="50" /></clipPath>
+  <g clip-path="url(#marquee-clip)">
+    <g class="track">
+      <text x="40" y="268" fill="#d4d3c9" font-size="17" font-weight="500" letter-spacing="2.2" class="sans">FLUTTER   ·   THREE.JS   ·   LARAVEL   ·   REACT   ·   TAILWIND   ·   SUPABASE   ·   ESP8266   ·   FLUTTER   ·   THREE.JS   ·   LARAVEL   ·   REACT   ·   TAILWIND   ·   SUPABASE   ·   ESP8266   ·   FLUTTER   ·   THREE.JS   ·   LARAVEL   ·   REACT   ·   TAILWIND   ·   SUPABASE   ·   ESP8266   ·   </text>
+    </g>
+  </g>
+  <line x1="40" y1="286" x2="960" y2="286" stroke="rgba(243,240,232,0.20)" stroke-width="1" />
+</svg>

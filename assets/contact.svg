@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-label="Contact mhattaprima">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.12em; }
+    .sans { font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-33.3333%); }
+    }
+    .slide { animation: slide 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .slide { animation: none; }
+    }
+  </style>
+  <rect width="1000" height="156" rx="14" fill="#10110f" />
+  <line x1="40" y1="22" x2="960" y2="22" stroke="rgba(243,240,232,0.20)" stroke-width="1" />
+  <clipPath id="contact-clip"><rect x="40" y="24" width="920" height="58" /></clipPath>
+  <g clip-path="url(#contact-clip)">
+    <g class="slide">
+      <text x="40" y="64" fill="#d4d3c9" font-size="30" font-weight="500" letter-spacing="1.2" class="sans">GOT A PROJECT? LET&apos;S TALK   ·   WORK TOGETHER   ·   GOT A PROJECT? LET&apos;S TALK   ·   WORK TOGETHER   ·   GOT A PROJECT? LET&apos;S TALK   ·   WORK TOGETHER   ·   </text>
+    </g>
+  </g>
+  <line x1="40" y1="84" x2="960" y2="84" stroke="rgba(243,240,232,0.20)" stroke-width="1" />
+  <text x="40" y="128" fill="#f3f0e8" font-size="30" font-weight="600" letter-spacing="-0.8" class="sans">@mhattaprima</text>
+  <text x="960" y="124" text-anchor="end" fill="#b2b2a8" font-size="13" class="mono">OPEN FOR WEB, FLUTTER &amp; IOT</text>
+</svg>
