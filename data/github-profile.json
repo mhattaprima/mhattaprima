@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-22T15:05:23.440Z",
+  "syncedAt": "2026-12-23T02:22:35.224Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -8,10 +8,10 @@
     "bio": "",
     "location": "Indonesia",
     "email": "m.hattaprima@gmail.com",
-    "followers": 2,
-    "following": 2,
+    "followers": 3,
+    "following": 3,
     "totalRepos": 8,
-    "totalStars": 12,
+    "totalStars": 21,
     "htmlUrl": "https://github.com/mhattaprima",
     "createdAt": "2026-04-28T12:02:51Z"
   },
@@ -27,62 +27,73 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 40
+      "percentage": 41
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percentage": 20
+      "percentage": 18
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percentage": 13
+      "percentage": 11
     },
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 11
+      "percentage": 9
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percentage": 8
+      "percentage": 9
     },
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "percentage": 4
+      "name": "HTML",
+      "color": "#e34c26",
+      "percentage": 6
     }
   ],
   "repos": [
     {
-      "name": "mhattaprima",
-      "description": "",
+      "name": "portofolio",
+      "description": "GitHub-synced Kinetic Editorial developer portfolio built with Vite, Vanilla JS, GSAP, and automated GitHub Pages deployment.",
       "language": "JavaScript",
-      "stars": 0,
+      "stars": 3,
       "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "",
-      "pushedAt": "2026-12-22T15:04:59Z",
+      "url": "https://github.com/mhattaprima/portofolio",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-23T02:22:19Z",
       "fork": false
     },
     {
-      "name": "portofolio",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 2,
+      "name": "AutoPas",
+      "description": "Mobile workshop cashier app (Flutter + Supabase PostgreSQL + WhatsApp wa.me) for Teaching Factory TKRO SMK Negeri Pasirian.",
+      "language": "Dart",
+      "stars": 3,
       "forks": 0,
-      "url": "https://github.com/mhattaprima/portofolio",
+      "url": "https://github.com/mhattaprima/AutoPas",
       "homepage": "",
-      "pushedAt": "2026-12-22T15:04:45Z",
+      "pushedAt": "2026-12-23T02:19:45Z",
+      "fork": false
+    },
+    {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-22T15:05:24Z",
       "fork": false
     },
     {
       "name": "csv-validator-template",
-      "description": "Reusable YAML-configured CSV validator and auto-report generator template built with Python and SOLID principles.",
-      "language": "Python",
-      "stars": 0,
+      "description": "Reusable YAML-configured CSV validator and auto-report generator template built with Python, SOLID principles, pytest, Ruff, and GitHub Pages UI.",
+      "language": "JavaScript",
+      "stars": 2,
       "forks": 0,
       "url": "https://github.com/mhattaprima/csv-validator-template",
       "homepage": "https://mhattaprima.github.io/csv-validator-template/",
@@ -91,9 +102,9 @@
     },
     {
       "name": "bracketku",
-      "description": "Single Elimination tournament bracket manager built with Laravel 13, MySQL 8, Vanilla JS, and SOLID principles.",
+      "description": "Single Elimination tournament bracket manager built with Laravel 13, MySQL 8, SOLID architecture, REST API, PHPUnit, and GitHub Actions CI.",
       "language": "PHP",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/bracketku",
       "homepage": "",
@@ -102,9 +113,9 @@
     },
     {
       "name": "Biodata-Alkhawarizmi",
-      "description": "",
+      "description": "Educational Indonesian static biography site of Al-Khawarizmi built with HTML5, CSS3, and Vanilla JS (timeline, lightbox, carousel).",
       "language": "CSS",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/Biodata-Alkhawarizmi",
       "homepage": "",
@@ -113,9 +124,9 @@
     },
     {
       "name": "archipelago-hatta",
-      "description": "",
+      "description": "Interactive 3D paper-cut island sea-chart portfolio built with Three.js, Vite, GLB models, day/night cycle, and EN/ID i18n.",
       "language": "JavaScript",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/archipelago-hatta",
       "homepage": "",
@@ -124,33 +135,22 @@
     },
     {
       "name": "web-blynk",
-      "description": "",
+      "description": "Single-file ESP8266 2-channel relay control dashboard using Blynk Cloud External API, scheduling timers, and activity log.",
       "language": "HTML",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/web-blynk",
       "homepage": "",
       "pushedAt": "2026-12-20T12:16:27Z",
       "fork": false
-    },
-    {
-      "name": "AutoPas",
-      "description": "",
-      "language": "Dart",
-      "stars": 2,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/AutoPas",
-      "homepage": "",
-      "pushedAt": "2026-12-20T10:26:12Z",
-      "fork": false
     }
   ],
   "contributions": {
-    "totalContributions": 92,
+    "totalContributions": 97,
     "streak": {
-      "current": 1,
+      "current": 2,
       "longest": 2,
-      "totalDays": 7
+      "totalDays": 8
     },
     "days": [
       {
@@ -1620,6 +1620,10 @@
       {
         "date": "2026-12-22",
         "level": 4
+      },
+      {
+        "date": "2026-12-23",
+        "level": 2
       }
     ]
   }
