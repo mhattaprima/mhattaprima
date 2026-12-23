@@ -1,11 +1,11 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-23T02:22:35.224Z",
+  "syncedAt": "2026-12-23T04:19:44.282Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
     "name": "Muhammad Hatta",
-    "bio": "",
+    "bio": "SMK RPL Student · Backend & Full-Stack Dev (PHP, Laravel, Python, MySQL, PostgreSQL) · Open to Junior SE roles",
     "location": "Indonesia",
     "email": "m.hattaprima@gmail.com",
     "followers": 3,
@@ -57,6 +57,17 @@
   ],
   "repos": [
     {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-23T02:22:36Z",
+      "fork": false
+    },
+    {
       "name": "portofolio",
       "description": "GitHub-synced Kinetic Editorial developer portfolio built with Vite, Vanilla JS, GSAP, and automated GitHub Pages deployment.",
       "language": "JavaScript",
@@ -76,17 +87,6 @@
       "url": "https://github.com/mhattaprima/AutoPas",
       "homepage": "",
       "pushedAt": "2026-12-23T02:19:45Z",
-      "fork": false
-    },
-    {
-      "name": "mhattaprima",
-      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-22T15:05:24Z",
       "fork": false
     },
     {
@@ -118,7 +118,7 @@
       "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/Biodata-Alkhawarizmi",
-      "homepage": "",
+      "homepage": "https://mhattaprima.github.io/Biodata-Alkhawarizmi/",
       "pushedAt": "2026-12-20T12:16:35Z",
       "fork": false
     },
@@ -129,7 +129,7 @@
       "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/archipelago-hatta",
-      "homepage": "",
+      "homepage": "https://archipelago-hatta.vercel.app",
       "pushedAt": "2026-12-20T12:16:31Z",
       "fork": false
     },
