@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-24T04:27:16.266Z",
+  "syncedAt": "2026-12-25T04:05:36.118Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -10,7 +10,7 @@
     "email": "m.hattaprima@gmail.com",
     "followers": 3,
     "following": 3,
-    "totalRepos": 8,
+    "totalRepos": 9,
     "totalStars": 21,
     "htmlUrl": "https://github.com/mhattaprima",
     "createdAt": "2026-04-28T12:02:51Z"
@@ -27,35 +27,46 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 41
-    },
-    {
-      "name": "Dart",
-      "color": "#00B4AB",
-      "percentage": 18
+      "percentage": 34
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percentage": 11
+      "percentage": 21
     },
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 9
+      "percentage": 16
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "percentage": 13
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percentage": 9
+      "percentage": 8
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percentage": 6
+      "percentage": 5
     }
   ],
   "repos": [
+    {
+      "name": "belajarsql",
+      "description": "Interactive MySQL 8 learning platform and safe SQL sandbox built with Laravel 13, SOLID principles, and automated grading.",
+      "language": "PHP",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/belajarsql",
+      "homepage": "",
+      "pushedAt": "2026-12-24T16:41:38Z",
+      "fork": false
+    },
     {
       "name": "mhattaprima",
       "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
@@ -64,7 +75,7 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/mhattaprima",
       "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-23T04:19:46Z",
+      "pushedAt": "2026-12-24T04:27:17Z",
       "fork": false
     },
     {
@@ -146,11 +157,11 @@
     }
   ],
   "contributions": {
-    "totalContributions": 97,
+    "totalContributions": 117,
     "streak": {
-      "current": 2,
-      "longest": 2,
-      "totalDays": 8
+      "current": 3,
+      "longest": 3,
+      "totalDays": 9
     },
     "days": [
       {
@@ -1627,6 +1638,10 @@
       },
       {
         "date": "2026-12-24",
+        "level": 4
+      },
+      {
+        "date": "2026-12-25",
         "level": 0
       }
     ]
