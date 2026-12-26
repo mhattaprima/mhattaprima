@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-25T04:05:36.118Z",
+  "syncedAt": "2026-12-26T04:03:40.205Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -37,7 +37,7 @@
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 16
+      "percentage": 17
     },
     {
       "name": "Dart",
@@ -64,7 +64,7 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/belajarsql",
       "homepage": "",
-      "pushedAt": "2026-12-24T16:41:38Z",
+      "pushedAt": "2026-12-25T12:35:51Z",
       "fork": false
     },
     {
@@ -75,7 +75,7 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/mhattaprima",
       "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-24T04:27:17Z",
+      "pushedAt": "2026-12-25T04:05:37Z",
       "fork": false
     },
     {
@@ -157,11 +157,11 @@
     }
   ],
   "contributions": {
-    "totalContributions": 117,
+    "totalContributions": 120,
     "streak": {
-      "current": 3,
-      "longest": 3,
-      "totalDays": 9
+      "current": 4,
+      "longest": 4,
+      "totalDays": 10
     },
     "days": [
       {
@@ -1642,6 +1642,10 @@
       },
       {
         "date": "2026-12-25",
+        "level": 2
+      },
+      {
+        "date": "2026-12-26",
         "level": 0
       }
     ]
