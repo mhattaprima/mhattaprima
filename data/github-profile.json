@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-26T04:03:40.205Z",
+  "syncedAt": "2026-12-27T03:46:39.339Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -10,7 +10,7 @@
     "email": "m.hattaprima@gmail.com",
     "followers": 3,
     "following": 3,
-    "totalRepos": 9,
+    "totalRepos": 11,
     "totalStars": 21,
     "htmlUrl": "https://github.com/mhattaprima",
     "createdAt": "2026-04-28T12:02:51Z"
@@ -27,44 +27,55 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 34
+      "percentage": 28
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "percentage": 19
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percentage": 21
+      "percentage": 17
     },
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 17
+      "percentage": 14
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percentage": 13
+      "percentage": 11
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percentage": 8
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "percentage": 5
+      "percentage": 6
     }
   ],
   "repos": [
     {
-      "name": "belajarsql",
-      "description": "Interactive MySQL 8 learning platform and safe SQL sandbox built with Laravel 13, SOLID principles, and automated grading.",
-      "language": "PHP",
+      "name": "keliling-ub",
+      "description": "Keliling UB — Interactive 3D Campus Exploration Game for Universitas Brawijaya Malang (Blender + Three.js)",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/mhattaprima/belajarsql",
+      "url": "https://github.com/mhattaprima/keliling-ub",
       "homepage": "",
-      "pushedAt": "2026-12-25T12:35:51Z",
+      "pushedAt": "2026-12-26T17:13:07Z",
+      "fork": false
+    },
+    {
+      "name": "roblox-studio-skill-pro-max",
+      "description": "Expert 7-skill AI Agent plugin suite for end-to-end Roblox game development across Roblox Studio, Blender, and FigCraft MCPs.",
+      "language": "Open source",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/roblox-studio-skill-pro-max",
+      "homepage": "",
+      "pushedAt": "2026-12-26T15:42:54Z",
       "fork": false
     },
     {
@@ -75,7 +86,18 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/mhattaprima",
       "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-25T04:05:37Z",
+      "pushedAt": "2026-12-26T04:03:41Z",
+      "fork": false
+    },
+    {
+      "name": "belajarsql",
+      "description": "Interactive MySQL 8 learning platform and safe SQL sandbox built with Laravel 13, SOLID principles, and automated grading.",
+      "language": "PHP",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/belajarsql",
+      "homepage": "",
+      "pushedAt": "2026-12-25T12:35:51Z",
       "fork": false
     },
     {
@@ -157,41 +179,13 @@
     }
   ],
   "contributions": {
-    "totalContributions": 120,
+    "totalContributions": 139,
     "streak": {
-      "current": 4,
-      "longest": 4,
-      "totalDays": 10
+      "current": 6,
+      "longest": 6,
+      "totalDays": 12
     },
     "days": [
-      {
-        "date": "2025-12-21",
-        "level": 0
-      },
-      {
-        "date": "2025-12-22",
-        "level": 0
-      },
-      {
-        "date": "2025-12-23",
-        "level": 0
-      },
-      {
-        "date": "2025-12-24",
-        "level": 0
-      },
-      {
-        "date": "2025-12-25",
-        "level": 0
-      },
-      {
-        "date": "2025-12-26",
-        "level": 0
-      },
-      {
-        "date": "2025-12-27",
-        "level": 0
-      },
       {
         "date": "2025-12-28",
         "level": 0
@@ -678,7 +672,7 @@
       },
       {
         "date": "2026-04-28",
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-04-29",
@@ -706,7 +700,7 @@
       },
       {
         "date": "2026-05-05",
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-05-06",
@@ -1642,11 +1636,15 @@
       },
       {
         "date": "2026-12-25",
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-12-26",
-        "level": 0
+        "level": 4
+      },
+      {
+        "date": "2026-12-27",
+        "level": 2
       }
     ]
   }
