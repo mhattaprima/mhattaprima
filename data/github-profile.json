@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-27T03:46:39.339Z",
+  "syncedAt": "2026-12-28T04:10:43.591Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -27,32 +27,32 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 28
+      "percentage": 25
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "percentage": 19
+      "percentage": 20
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percentage": 17
+      "percentage": 15
     },
     {
       "name": "Blade",
       "color": "#8b8d83",
-      "percentage": 14
+      "percentage": 12
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percentage": 11
+      "percentage": 10
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "percentage": 6
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "percentage": 7
     }
   ],
   "repos": [
@@ -63,8 +63,19 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/mhattaprima/keliling-ub",
-      "homepage": "",
-      "pushedAt": "2026-12-26T17:13:07Z",
+      "homepage": "https://mhattaprima.github.io/keliling-ub/",
+      "pushedAt": "2026-12-28T01:56:29Z",
+      "fork": false
+    },
+    {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-27T03:46:41Z",
       "fork": false
     },
     {
@@ -76,17 +87,6 @@
       "url": "https://github.com/mhattaprima/roblox-studio-skill-pro-max",
       "homepage": "",
       "pushedAt": "2026-12-26T15:42:54Z",
-      "fork": false
-    },
-    {
-      "name": "mhattaprima",
-      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-26T04:03:41Z",
       "fork": false
     },
     {
@@ -179,11 +179,11 @@
     }
   ],
   "contributions": {
-    "totalContributions": 139,
+    "totalContributions": 159,
     "streak": {
-      "current": 6,
-      "longest": 6,
-      "totalDays": 12
+      "current": 7,
+      "longest": 7,
+      "totalDays": 13
     },
     "days": [
       {
@@ -1644,7 +1644,11 @@
       },
       {
         "date": "2026-12-27",
-        "level": 2
+        "level": 4
+      },
+      {
+        "date": "2026-12-28",
+        "level": 3
       }
     ]
   }
