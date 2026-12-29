@@ -16,13 +16,13 @@
       <text x="40" y="122" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">11</text>
     
       <text x="255" y="78" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">CONTRIBUTIONS (1Y)</text>
-      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">159</text>
+      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">163</text>
     
       <text x="40" y="170" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">ACTIVE DAYS</text>
       <text x="40" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">13</text>
     
       <text x="255" y="170" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">FOLLOWERS</text>
-      <text x="255" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">3</text>
+      <text x="255" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">4</text>
     
 
   <clipPath id="lang-bar"><rect x="540" y="94" width="420" height="14" rx="7" /></clipPath>

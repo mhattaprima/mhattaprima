@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-28T04:10:43.591Z",
+  "syncedAt": "2026-12-29T05:30:52.289Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -8,10 +8,10 @@
     "bio": "SMK RPL Student · Backend & Full-Stack Dev (PHP, Laravel, Python, MySQL, PostgreSQL) · Open to Junior SE roles",
     "location": "Indonesia",
     "email": "m.hattaprima@gmail.com",
-    "followers": 3,
-    "following": 3,
+    "followers": 4,
+    "following": 4,
     "totalRepos": 11,
-    "totalStars": 21,
+    "totalStars": 32,
     "htmlUrl": "https://github.com/mhattaprima",
     "createdAt": "2026-04-28T12:02:51Z"
   },
@@ -57,10 +57,21 @@
   ],
   "repos": [
     {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-28T04:10:44Z",
+      "fork": false
+    },
+    {
       "name": "keliling-ub",
       "description": "Keliling UB — Interactive 3D Campus Exploration Game for Universitas Brawijaya Malang (Blender + Three.js)",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/mhattaprima/keliling-ub",
       "homepage": "https://mhattaprima.github.io/keliling-ub/",
@@ -68,21 +79,10 @@
       "fork": false
     },
     {
-      "name": "mhattaprima",
-      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-27T03:46:41Z",
-      "fork": false
-    },
-    {
       "name": "roblox-studio-skill-pro-max",
       "description": "Expert 7-skill AI Agent plugin suite for end-to-end Roblox game development across Roblox Studio, Blender, and FigCraft MCPs.",
       "language": "Open source",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/mhattaprima/roblox-studio-skill-pro-max",
       "homepage": "",
@@ -93,7 +93,7 @@
       "name": "belajarsql",
       "description": "Interactive MySQL 8 learning platform and safe SQL sandbox built with Laravel 13, SOLID principles, and automated grading.",
       "language": "PHP",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/mhattaprima/belajarsql",
       "homepage": "",
@@ -104,7 +104,7 @@
       "name": "portofolio",
       "description": "GitHub-synced Kinetic Editorial developer portfolio built with Vite, Vanilla JS, GSAP, and automated GitHub Pages deployment.",
       "language": "JavaScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/portofolio",
       "homepage": "https://mhattaprima.github.io/portofolio/",
@@ -115,7 +115,7 @@
       "name": "AutoPas",
       "description": "Mobile workshop cashier app (Flutter + Supabase PostgreSQL + WhatsApp wa.me) for Teaching Factory TKRO SMK Negeri Pasirian.",
       "language": "Dart",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/AutoPas",
       "homepage": "",
@@ -126,7 +126,7 @@
       "name": "csv-validator-template",
       "description": "Reusable YAML-configured CSV validator and auto-report generator template built with Python, SOLID principles, pytest, Ruff, and GitHub Pages UI.",
       "language": "JavaScript",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "url": "https://github.com/mhattaprima/csv-validator-template",
       "homepage": "https://mhattaprima.github.io/csv-validator-template/",
@@ -137,7 +137,7 @@
       "name": "bracketku",
       "description": "Single Elimination tournament bracket manager built with Laravel 13, MySQL 8, SOLID architecture, REST API, PHPUnit, and GitHub Actions CI.",
       "language": "PHP",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/bracketku",
       "homepage": "",
@@ -148,7 +148,7 @@
       "name": "Biodata-Alkhawarizmi",
       "description": "Educational Indonesian static biography site of Al-Khawarizmi built with HTML5, CSS3, and Vanilla JS (timeline, lightbox, carousel).",
       "language": "CSS",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/Biodata-Alkhawarizmi",
       "homepage": "https://mhattaprima.github.io/Biodata-Alkhawarizmi/",
@@ -159,7 +159,7 @@
       "name": "archipelago-hatta",
       "description": "Interactive 3D paper-cut island sea-chart portfolio built with Three.js, Vite, GLB models, day/night cycle, and EN/ID i18n.",
       "language": "JavaScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/archipelago-hatta",
       "homepage": "https://archipelago-hatta.vercel.app",
@@ -170,7 +170,7 @@
       "name": "web-blynk",
       "description": "Single-file ESP8266 2-channel relay control dashboard using Blynk Cloud External API, scheduling timers, and activity log.",
       "language": "HTML",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "url": "https://github.com/mhattaprima/web-blynk",
       "homepage": "",
@@ -179,7 +179,7 @@
     }
   ],
   "contributions": {
-    "totalContributions": 159,
+    "totalContributions": 163,
     "streak": {
       "current": 7,
       "longest": 7,
@@ -1648,7 +1648,11 @@
       },
       {
         "date": "2026-12-28",
-        "level": 3
+        "level": 4
+      },
+      {
+        "date": "2026-12-29",
+        "level": 0
       }
     ]
   }
