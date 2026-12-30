@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-29T05:30:52.289Z",
+  "syncedAt": "2026-12-30T04:28:47.192Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -10,7 +10,7 @@
     "email": "m.hattaprima@gmail.com",
     "followers": 4,
     "following": 4,
-    "totalRepos": 11,
+    "totalRepos": 12,
     "totalStars": 32,
     "htmlUrl": "https://github.com/mhattaprima",
     "createdAt": "2026-04-28T12:02:51Z"
@@ -27,46 +27,35 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 25
-    },
-    {
-      "name": "Python",
-      "color": "#3572A5",
-      "percentage": 20
-    },
-    {
-      "name": "PHP",
-      "color": "#4F5D95",
-      "percentage": 15
-    },
-    {
-      "name": "Blade",
-      "color": "#8b8d83",
-      "percentage": 12
-    },
-    {
-      "name": "Dart",
-      "color": "#00B4AB",
-      "percentage": 10
+      "percentage": 22
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percentage": 7
+      "percentage": 19
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "percentage": 17
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "percentage": 13
+    },
+    {
+      "name": "Blade",
+      "color": "#8b8d83",
+      "percentage": 11
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "percentage": 8
     }
   ],
   "repos": [
-    {
-      "name": "mhattaprima",
-      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-28T04:10:44Z",
-      "fork": false
-    },
     {
       "name": "keliling-ub",
       "description": "Keliling UB — Interactive 3D Campus Exploration Game for Universitas Brawijaya Malang (Blender + Three.js)",
@@ -75,7 +64,29 @@
       "forks": 0,
       "url": "https://github.com/mhattaprima/keliling-ub",
       "homepage": "https://mhattaprima.github.io/keliling-ub/",
-      "pushedAt": "2026-12-28T01:56:29Z",
+      "pushedAt": "2026-12-30T02:21:08Z",
+      "fork": false
+    },
+    {
+      "name": "Nuzul-Fighter",
+      "description": "Gabut gabutan",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/Nuzul-Fighter",
+      "homepage": "",
+      "pushedAt": "2026-12-30T01:43:09Z",
+      "fork": false
+    },
+    {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-29T05:30:53Z",
       "fork": false
     },
     {
@@ -179,11 +190,11 @@
     }
   ],
   "contributions": {
-    "totalContributions": 163,
+    "totalContributions": 167,
     "streak": {
-      "current": 7,
+      "current": 1,
       "longest": 7,
-      "totalDays": 13
+      "totalDays": 14
     },
     "days": [
       {
@@ -1653,6 +1664,10 @@
       {
         "date": "2026-12-29",
         "level": 0
+      },
+      {
+        "date": "2026-12-30",
+        "level": 2
       }
     ]
   }

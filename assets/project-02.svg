@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="136" viewBox="0 0 1000 136" role="img" aria-label="roblox-studio-skill-pro-max — Expert 7-skill AI Agent plugin suite for end-to-end Roblox game development across Roblox Studio, Blender, an…">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="136" viewBox="0 0 1000 136" role="img" aria-label="Nuzul-Fighter — Gabut gabutan">
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.1em; }
     .sans { font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
@@ -7,10 +7,10 @@
   <line x1="40" y1="16" x2="960" y2="16" stroke="rgba(243,240,232,0.11)" stroke-width="1" />
   <line x1="720" y1="16" x2="960" y2="16" stroke="#d3ff52" stroke-width="1.5" opacity="0.7" />
 
-  <text x="40" y="42" fill="#8b8d83" font-size="11" font-weight="600" class="mono">PROJECT 02 / 10</text>
-  <text x="960" y="42" text-anchor="end" fill="#b2b2a8" font-size="11" class="mono"><tspan fill="#8b8d83" font-size="12" dy="-0.5">●</tspan><tspan dx="7" dy="0.5">OPEN SOURCE  /  1 STARS  /  26 DEC 2026</tspan></text>
+  <text x="40" y="42" fill="#8b8d83" font-size="11" font-weight="600" class="mono">PROJECT 02 / 11</text>
+  <text x="960" y="42" text-anchor="end" fill="#b2b2a8" font-size="11" class="mono"><tspan fill="#3178c6" font-size="12" dy="-0.5">●</tspan><tspan dx="7" dy="0.5">TYPESCRIPT  /  0 STARS  /  30 DEC 2026</tspan></text>
 
-  <text x="40" y="88" fill="#f3f0e8" font-size="38" font-weight="600" letter-spacing="-1" class="sans">ROBLOX STUDIO SKILL PRO MAX</text>
+  <text x="40" y="88" fill="#f3f0e8" font-size="38" font-weight="600" letter-spacing="-1" class="sans">NUZUL FIGHTER</text>
   <text x="960" y="86" text-anchor="end" fill="#d3ff52" font-size="22" font-weight="600" class="sans">↗</text>
-  <text x="42" y="116" fill="#b2b2a8" font-size="14" class="sans">Expert 7-skill AI Agent plugin suite for end-to-end Roblox game development across Roblox Studio, Blender, an…</text>
+  <text x="42" y="116" fill="#b2b2a8" font-size="14" class="sans">Gabut gabutan</text>
 </svg>

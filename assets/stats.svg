@@ -13,13 +13,13 @@
 
   
       <text x="40" y="78" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">PUBLIC REPOSITORIES</text>
-      <text x="40" y="122" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">11</text>
+      <text x="40" y="122" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">12</text>
     
       <text x="255" y="78" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">CONTRIBUTIONS (1Y)</text>
-      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">163</text>
+      <text x="255" y="122" fill="#d3ff52" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">167</text>
     
       <text x="40" y="170" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">ACTIVE DAYS</text>
-      <text x="40" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">13</text>
+      <text x="40" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">14</text>
     
       <text x="255" y="170" fill="#8b8d83" font-size="10.5" font-weight="600" class="mono">FOLLOWERS</text>
       <text x="255" y="214" fill="#f3f0e8" font-size="42" font-weight="600" letter-spacing="-1.2" class="sans">4</text>
@@ -28,31 +28,31 @@
   <clipPath id="lang-bar"><rect x="540" y="94" width="420" height="14" rx="7" /></clipPath>
   <rect x="540" y="94" width="420" height="14" rx="7" fill="#1e211c" />
   <g clip-path="url(#lang-bar)">
-    <rect x="540" y="94" width="118" height="14" fill="#f1e05a" /><rect x="658" y="94" width="94" height="14" fill="#3572A5" /><rect x="752" y="94" width="71" height="14" fill="#4F5D95" /><rect x="823" y="94" width="57" height="14" fill="#8b8d83" /><rect x="880" y="94" width="47" height="14" fill="#00B4AB" /><rect x="927" y="94" width="33" height="14" fill="#3178c6" />
+    <rect x="540" y="94" width="103" height="14" fill="#f1e05a" /><rect x="643" y="94" width="89" height="14" fill="#3178c6" /><rect x="732" y="94" width="79" height="14" fill="#3572A5" /><rect x="811" y="94" width="61" height="14" fill="#4F5D95" /><rect x="872" y="94" width="51" height="14" fill="#8b8d83" /><rect x="923" y="94" width="37" height="14" fill="#00B4AB" />
   </g>
   
       <circle cx="545" cy="136" r="4.5" fill="#f1e05a" />
       <text x="558" y="140" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">JavaScript</text>
-      <text x="738" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">25%</text>
+      <text x="738" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">22%</text>
     
-      <circle cx="761" cy="136" r="4.5" fill="#3572A5" />
-      <text x="774" y="140" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Python</text>
-      <text x="954" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">20%</text>
+      <circle cx="761" cy="136" r="4.5" fill="#3178c6" />
+      <text x="774" y="140" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">TypeScript</text>
+      <text x="954" y="140" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">19%</text>
     
-      <circle cx="545" cy="170" r="4.5" fill="#4F5D95" />
-      <text x="558" y="174" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">PHP</text>
-      <text x="738" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">15%</text>
+      <circle cx="545" cy="170" r="4.5" fill="#3572A5" />
+      <text x="558" y="174" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Python</text>
+      <text x="738" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">17%</text>
     
-      <circle cx="761" cy="170" r="4.5" fill="#8b8d83" />
-      <text x="774" y="174" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Blade</text>
-      <text x="954" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">12%</text>
+      <circle cx="761" cy="170" r="4.5" fill="#4F5D95" />
+      <text x="774" y="174" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">PHP</text>
+      <text x="954" y="174" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">13%</text>
     
-      <circle cx="545" cy="204" r="4.5" fill="#00B4AB" />
-      <text x="558" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Dart</text>
-      <text x="738" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">10%</text>
+      <circle cx="545" cy="204" r="4.5" fill="#8b8d83" />
+      <text x="558" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Blade</text>
+      <text x="738" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">11%</text>
     
-      <circle cx="761" cy="204" r="4.5" fill="#3178c6" />
-      <text x="774" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">TypeScript</text>
-      <text x="954" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">7%</text>
+      <circle cx="761" cy="204" r="4.5" fill="#00B4AB" />
+      <text x="774" y="208" fill="#d4d3c9" font-size="13.5" font-weight="500" class="sans">Dart</text>
+      <text x="954" y="208" text-anchor="end" fill="#b2b2a8" font-size="12.5" class="mono">8%</text>
     
 </svg>
