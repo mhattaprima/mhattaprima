@@ -1,6 +1,6 @@
 {
   "username": "mhattaprima",
-  "syncedAt": "2026-12-30T04:28:47.192Z",
+  "syncedAt": "2026-12-31T04:38:08.129Z",
   "source": "github-api",
   "profile": {
     "username": "mhattaprima",
@@ -57,6 +57,17 @@
   ],
   "repos": [
     {
+      "name": "mhattaprima",
+      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "url": "https://github.com/mhattaprima/mhattaprima",
+      "homepage": "https://mhattaprima.github.io/portofolio/",
+      "pushedAt": "2026-12-30T04:28:48Z",
+      "fork": false
+    },
+    {
       "name": "keliling-ub",
       "description": "Keliling UB — Interactive 3D Campus Exploration Game for Universitas Brawijaya Malang (Blender + Three.js)",
       "language": "Python",
@@ -76,17 +87,6 @@
       "url": "https://github.com/mhattaprima/Nuzul-Fighter",
       "homepage": "",
       "pushedAt": "2026-12-30T01:43:09Z",
-      "fork": false
-    },
-    {
-      "name": "mhattaprima",
-      "description": "Auto-synced Kinetic Editorial GitHub profile README powered by GitHub Actions and generated SVG cards.",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "url": "https://github.com/mhattaprima/mhattaprima",
-      "homepage": "https://mhattaprima.github.io/portofolio/",
-      "pushedAt": "2026-12-29T05:30:53Z",
       "fork": false
     },
     {
@@ -1668,6 +1668,10 @@
       {
         "date": "2026-12-30",
         "level": 2
+      },
+      {
+        "date": "2026-12-31",
+        "level": 0
       }
     ]
   }
